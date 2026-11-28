@@ -85,6 +85,8 @@ Here are the first 75 slides of the 4 day, 159 slide presentation that we create
 
 [2900: Dountil](https://rumble.com/v7gzy1w-2900-dountil.html)
 
+[3000: Reverse -v- Mode ](https://rumble.com/v7gzy8m-3000-reverse-v-mode.html) 🤓
+
 (more scheduled ... be sure to [subscribe](https://rumble.com/c/c-7970576))?
 
 ![2021 Edition](https://github.com/soft9000/Vb-For-Beginners/blob/main/_Graphics/CoverAmazonKindle.png)
