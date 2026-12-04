@@ -91,6 +91,8 @@ Here are the first 75 slides of the 4 day, 159 slide presentation that we create
 
 [3200: More Data Converts](https://rumble.com/v7gzyrk-3200-more-converts.html)
 
+[3300: FM Calc Challenge](https://rumble.com/v7gzz68-3300-fm-calc-challenge.html)
+
 (more scheduled ... be sure to [subscribe](https://rumble.com/c/c-7970576))?
 
 ![2021 Edition](https://github.com/soft9000/Vb-For-Beginners/blob/main/_Graphics/CoverAmazonKindle.png)
