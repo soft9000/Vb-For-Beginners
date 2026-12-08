@@ -1,3 +1,11 @@
+
+# 🚀The Group
+Busily branching beyond the book, we're diving even deeper into promoting "***Visual BASIC for Everyone***", so here is [the group](https://github.com/Visual-Basic-for-Everyone) you might also be looking for?
+
+---
+---
+
+
 # 🌐Visual Basic for Beginners
 The **VB.Net** source code in this project supports the book on [Amazon](https://www.amazon.com/dp/B09HG552Z4). 
 
@@ -20,9 +28,6 @@ So if you're looking for more fun facts about why **VB.Net** matters then here i
 Faster, cheaper, and focusing upon the core VB.Net Frameworks - from your computer to the cloud and K8s what's not to like about running VB.Net on POSIX inspired operating systems? 
 
 🪄The how-to video [is here](https://rumble.com/v7h3fmo-visual-basic-on-linux.html).
-
-### 🚀The Group
-Busily branching beyond the book, we're diving even deeper into promoting "***Visual BASIC for Everyone***", so here is [the group](https://github.com/Visual-Basic-for-Everyone) you might be looking for?
 
 ### 🚀Teaser Videos
 Here are the first 75 slides of the 4 day, 159 slide presentation that we created & delivered for the Veterans Administration:
